@@ -1,0 +1,102 @@
+﻿/* NailAura customer pages: shared ivory, rose, serif headings and quiet borders. */
+.nailaura-wp .contact-details{display:flex;flex-direction:column;gap:5px}
+.nailaura-wp .contact-details a{font-size:12px;overflow-wrap:anywhere;min-height:36px;display:flex;align-items:center;text-underline-offset:4px}
+.nailaura-wp .contact-details a:hover{text-decoration:underline}
+.nailaura-wp .footer-contact{margin-top:20px}
+.nailaura-wp .footer-contact a{font-size:11px;color:#655c53}
+.nailaura-wp .studio-contact{align-self:start}
+.nailaura-wp .studio-contact-item{border-top:1px solid var(--line);padding:22px 0}
+.nailaura-wp .studio-contact-item>span{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.nailaura-wp .studio-contact-item>a{display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:clamp(13px,1.4vw,18px);overflow-wrap:anywhere;min-height:44px}
+.nailaura-wp .studio-contact .button{margin-top:10px}
+.nailaura-wp .account-support{display:flex;justify-content:space-between;align-items:center;gap:25px;background:var(--blush);padding:26px;margin-top:35px;clear:both}
+.nailaura-wp .account-support .eyebrow{font-size:9px;letter-spacing:1.5px;margin-bottom:8px}
+.nailaura-wp .account-support h2{font:400 25px/1.3 var(--serif);letter-spacing:-.4px;margin:0!important}
+.nailaura-wp .nailaura-account>.woocommerce>.account-support{max-width:900px;margin:35px auto 0}
+.nailaura-wp.nailaura-account-authenticated .nailaura-account>.woocommerce{display:grid;grid-template-columns:235px minmax(0,1fr);gap:32px;align-items:start}
+.nailaura-wp.nailaura-account-authenticated .nailaura-account>.woocommerce:before,.nailaura-wp.nailaura-account-authenticated .nailaura-account>.woocommerce:after{display:none}
+.nailaura-wp.nailaura-account-authenticated .nailaura-account>.woocommerce>.woocommerce-notices-wrapper{grid-column:1/-1}
+.nailaura-wp.nailaura-account-authenticated .nailaura-account>.woocommerce>.woocommerce-notices-wrapper:empty{display:none}
+.nailaura-wp.nailaura-account-authenticated .woocommerce .woocommerce-MyAccount-navigation{float:none;width:auto;position:sticky;top:125px}
+.nailaura-wp.nailaura-account-authenticated .woocommerce .woocommerce-MyAccount-content{float:none;width:auto;min-width:0;padding:35px;margin:0;border:1px solid var(--line);background:var(--white)}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-navigation ul{border:1px solid var(--line);padding:8px;background:var(--white)}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-navigation li{margin:0;padding:0;list-style:none}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-navigation a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 16px;min-height:52px;font:500 12px/1.6 var(--sans);border-bottom:1px solid var(--line);transition:background .2s,color .2s}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-navigation li:last-child a{border-bottom:0;color:var(--muted)}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-navigation a:after{content:'\2197';font-size:13px;color:var(--rose-dark)}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-navigation .is-active a{background:var(--blush);color:var(--rose-dark);border-left:2px solid var(--rose-dark);padding-left:14px}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-navigation a:hover{background:var(--paper);color:var(--rose-dark)}
+.nailaura-wp .woocommerce-MyAccount-content>p{font:13px/1.9 var(--sans);color:var(--muted);overflow-wrap:anywhere}
+.nailaura-wp .woocommerce-MyAccount-content>p a{text-decoration:underline;text-underline-offset:3px;color:var(--rose-dark)}
+.nailaura-wp .account-quick-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.nailaura-wp .account-quick-link{position:relative;display:block;padding:24px 42px 24px 24px;background:var(--paper);border:1px solid var(--line);transition:border-color .2s,background .2s}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content .account-quick-link h2{font:400 25px/1.3 var(--serif);letter-spacing:-.4px;margin:0 0 12px}
+.nailaura-wp .account-quick-link p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.nailaura-wp .account-quick-link>span{position:absolute;right:18px;top:27px;color:var(--rose-dark)}
+.nailaura-wp .account-quick-link:hover{border-color:var(--rose);background:var(--blush)}
+/* Native addresses, orders, downloads and saved payment methods. */
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Addresses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Addresses:before,.nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Addresses:after{display:none}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Address{float:none;width:100%;padding:24px;background:var(--paper);border:1px solid var(--line);min-width:0}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Address-title{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:18px}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Address-title h2{float:none;font-size:25px;margin:0}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Address-title .edit{float:none;font-size:11px;text-decoration:underline;text-underline-offset:4px;min-height:36px;display:inline-flex;align-items:center}
+.nailaura-wp .woocommerce .woocommerce-MyAccount-content address{font:13px/1.9 var(--sans);color:var(--muted);overflow-wrap:anywhere;border-radius:0}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-address-fields__field-wrapper,.nailaura-wp .woocommerce-MyAccount-content .woocommerce-EditAccountForm{display:flow-root}
+.nailaura-wp .woocommerce-MyAccount-content form>h2,.nailaura-wp .woocommerce-MyAccount-content form>h3{font-size:29px;margin-bottom:25px}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-EditAccountForm>p:last-child{margin:25px 0 0}
+.nailaura-wp .woocommerce-MyAccount-content table.shop_table{border:0;background:transparent;margin:18px 0 25px;width:100%;table-layout:auto}
+.nailaura-wp .woocommerce-MyAccount-content table.shop_table thead{background:var(--paper)}
+.nailaura-wp .woocommerce-MyAccount-content table.shop_table th{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);font-weight:500;white-space:normal}
+.nailaura-wp .woocommerce-MyAccount-content table.shop_table td{font-size:12px;padding:18px 12px;overflow-wrap:anywhere}
+.nailaura-wp .woocommerce-MyAccount-content table.shop_table .button{font-size:11px;padding:9px 14px;min-height:42px;margin:3px 3px 3px 0}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-orders-table__cell-order-status{color:var(--rose-dark);font-weight:500}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-pagination{display:flex;justify-content:space-between;gap:12px;margin:25px 0}
+.nailaura-wp .woocommerce-MyAccount-content mark{background:var(--blush);color:var(--rose-dark);padding:2px 6px}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-order-details,.nailaura-wp .woocommerce-MyAccount-content .woocommerce-customer-details{margin-top:30px}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-customer-details address{background:var(--paper);border:1px solid var(--line);padding:20px}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-info{margin:0 0 25px}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-info .button{float:none;margin:10px 0 0 12px}
+.nailaura-wp .woocommerce-MyAccount-content .woocommerce-PaymentMethods{list-style:none;margin:0;padding:0}
+.nailaura-wp .woocommerce-MyAccount-content #add_payment_method #payment{padding:22px;background:var(--paper);border:1px solid var(--line)}
+.nailaura-wp .woocommerce-MyAccount-content .wc-payment-form{border:0;padding:20px 0}
+.nailaura-wp .woocommerce-MyAccount-content .select2-container .select2-selection--single{height:48px;border:1px solid #cfc5b9;border-radius:0;background:var(--paper)}
+.nailaura-wp .woocommerce-MyAccount-content .select2-container .select2-selection__rendered{line-height:46px;padding-left:14px;font-size:14px}
+.nailaura-wp .woocommerce-MyAccount-content .select2-selection__arrow{height:46px}
+/* Authentication forms preserve native registration settings and password flow. */
+.nailaura-wp .nailaura-account .woocommerce #customer_login{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.nailaura-wp .nailaura-account .woocommerce #customer_login:before,.nailaura-wp .nailaura-account .woocommerce #customer_login:after{display:none}
+.nailaura-wp .nailaura-account .woocommerce #customer_login>div{width:auto;float:none;min-width:0}
+.nailaura-wp .nailaura-account .woocommerce #customer_login h2{font-size:32px;margin-bottom:22px}
+.nailaura-wp .nailaura-account .woocommerce #customer_login form{margin:0;max-width:none}
+.nailaura-wp .woocommerce form.lost_reset_password>p:first-child{font-size:13px;line-height:1.9;color:var(--muted);margin-bottom:25px}
+.nailaura-wp .woocommerce form.lost_reset_password .form-row{float:none;width:100%}
+.nailaura-wp .woocommerce form.lost_reset_password .button{margin-top:8px}
+@media(max-width:1100px){
+ .nailaura-wp.nailaura-account-authenticated .nailaura-account>.woocommerce{grid-template-columns:205px minmax(0,1fr);gap:24px}
+ .nailaura-wp.nailaura-account-authenticated .woocommerce .woocommerce-MyAccount-content{padding:28px}
+ .nailaura-wp .account-support{flex-direction:column;align-items:flex-start;gap:15px}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Addresses{grid-template-columns:1fr}
+}
+@media(max-width:800px){
+ .nailaura-wp.nailaura-account-authenticated .nailaura-account>.woocommerce{grid-template-columns:1fr;gap:25px}
+ .nailaura-wp.nailaura-account-authenticated .woocommerce .woocommerce-MyAccount-navigation{position:static}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-navigation ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-navigation a{border:0;height:100%;padding:12px;font-size:11px}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-navigation .is-active a{border:0;padding:12px;box-shadow:inset 0 -2px var(--rose-dark)}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-content table.shop_table_responsive tr td{padding:14px 12px}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-content table.shop_table_responsive tr{margin-bottom:18px;border:1px solid var(--line)}
+ .nailaura-wp .nailaura-account .woocommerce #customer_login{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .nailaura-wp.nailaura-account-authenticated .woocommerce .woocommerce-MyAccount-content{padding:22px}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-navigation ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nailaura-wp .account-quick-links{grid-template-columns:1fr;gap:14px}
+ .nailaura-wp .account-quick-link{padding:22px 40px 22px 22px}
+ .nailaura-wp .account-support{padding:22px;margin-top:28px}
+ .nailaura-wp .account-support h2{font-size:24px}
+ .nailaura-wp .woocommerce .woocommerce-MyAccount-content .woocommerce-Address{padding:20px}
+ .nailaura-wp .woocommerce-MyAccount-content .form-row-first,.nailaura-wp .woocommerce-MyAccount-content .form-row-last{float:none;width:100%}
+ .nailaura-wp .woocommerce-MyAccount-content .woocommerce-info .button{display:flex;margin:12px 0 0}
+ .nailaura-wp .studio-contact-item>a{font-size:13px}
+}

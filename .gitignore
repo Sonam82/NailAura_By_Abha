@@ -23,3 +23,6 @@ __pycache__/
 
 # Extracted temporary files
 extracted_assets/
+
+# Local WordPress snapshots may contain private configuration or customer data.
+wordpress/backups/

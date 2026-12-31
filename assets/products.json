@@ -1,267 +1,506 @@
 [
   {
-    "id": "blush-french-elegance",
-    "name": "Blush French Elegance",
-    "category": "french-tips",
-    "categoryLabel": "French Tips",
-    "price": 1299,
-    "rating": 5,
-    "reviewsCount": 38,
-    "badge": "bestseller",
-    "badgeText": "Best Seller",
-    "image": "assets/images/prod_blush_french_hd.png",
-    "gallery": [
-      "assets/images/prod_blush_french_hd.png",
-      "assets/images/hero_nails_hd.png",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "Soft blush tones meet classic French tips in a design that feels effortlessly elegant. Perfect for brunch dates, celebrations, or adding a polished touch to your everyday look.",
-    "shapes": [
-      "Almond",
-      "Oval",
-      "Coffin",
-      "Square"
-    ],
-    "finishes": [
-      "Glossy",
-      "Matte"
-    ],
-    "defaultShape": "Almond",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "french-tips",
-      "minimal-nude",
-      "best-sellers"
-    ]
-  },
-  {
-    "id": "blush-dream",
-    "name": "Blush Dream",
-    "category": "minimal-nude",
-    "categoryLabel": "Minimal & Nude",
-    "price": 1299,
-    "rating": 4.9,
-    "reviewsCount": 42,
-    "badge": "bestseller",
-    "badgeText": "Best Seller",
-    "image": "assets/images/prod_blush_dream_hd.png",
-    "gallery": [
-      "assets/images/prod_blush_dream_hd.png",
-      "assets/images/cat_everyday_hd.png",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "Understated luxury with delicate milky blush tones and a glass-like sheen that complements every skin tone.",
-    "shapes": [
-      "Almond",
-      "Oval",
-      "Square"
-    ],
-    "finishes": [
-      "Glossy"
-    ],
-    "defaultShape": "Almond",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "minimal-nude",
-      "everyday-elegance",
-      "best-sellers"
-    ]
-  },
-  {
-    "id": "lavender-bloom",
-    "name": "Lavender Bloom",
-    "category": "floral-artistic",
-    "categoryLabel": "Floral & Artistic",
-    "price": 1349,
-    "rating": 5,
-    "reviewsCount": 29,
-    "badge": "new",
-    "badgeText": "New Arrival",
-    "image": "assets/images/prod_lavender_bloom_hd.png",
-    "gallery": [
-      "assets/images/prod_lavender_bloom_hd.png",
-      "assets/images/prod_lavender_art.jpg",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "Hand-painted delicate botanical florals and soft lilac hues with micro-pearl accents for an ethereal aura.",
-    "shapes": [
-      "Almond",
-      "Coffin",
-      "Stiletto"
-    ],
-    "finishes": [
-      "Glossy",
-      "Matte"
-    ],
-    "defaultShape": "Almond",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "floral-artistic",
-      "new-arrivals"
-    ]
-  },
-  {
-    "id": "golden-hour",
-    "name": "Golden Hour",
-    "category": "glitter-glam",
-    "categoryLabel": "Glitter & Glam",
-    "price": 1399,
-    "rating": 4.9,
-    "reviewsCount": 54,
-    "badge": "bestseller",
-    "badgeText": "Trending",
-    "image": "assets/images/prod_golden_hour_hd.png",
-    "gallery": [
-      "assets/images/prod_golden_hour_hd.png",
-      "assets/images/prod_golden_chrome.jpg",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "Capturing sunset radiance with fine spun champagne shimmer, gilded leaf edges, and multifaceted sparkle.",
-    "shapes": [
-      "Almond",
-      "Coffin",
-      "Stiletto"
-    ],
-    "finishes": [
-      "Glossy"
-    ],
-    "defaultShape": "Coffin",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "glitter-glam",
-      "special-occasions",
-      "best-sellers"
-    ]
-  },
-  {
-    "id": "wild-hearts",
-    "name": "Wild Hearts",
-    "category": "floral-artistic",
-    "categoryLabel": "Artisan Nail Art",
-    "price": 1299,
-    "rating": 4.8,
-    "reviewsCount": 31,
-    "badge": "trending",
-    "badgeText": "Trending",
-    "image": "assets/images/prod_wild_hearts_hd.png",
-    "gallery": [
-      "assets/images/prod_wild_hearts_hd.png",
-      "assets/images/prod_wild_art.jpg",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "Contrasting moody noir accents with romantic hand-drawn micro heart motifs for effortless edgy charm.",
-    "shapes": [
-      "Almond",
-      "Square",
-      "Coffin"
-    ],
-    "finishes": [
-      "Glossy",
-      "Matte"
-    ],
-    "defaultShape": "Almond",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "floral-artistic",
-      "artisan-nail-art"
-    ]
-  },
-  {
-    "id": "rose-quartz-shimmer",
-    "name": "Rose Quartz Shimmer",
-    "category": "glitter-glam",
-    "categoryLabel": "Glitter & Glam",
+    "id": "tortoiseshell-blossom",
+    "name": "Tortoiseshell Blossom",
+    "category": "chrome-3d",
+    "categoryLabel": "Chrome & 3D Art",
+    "description": "Milky nude nails with brown tortoiseshell French tips and sculpted white flowers with gold centres.",
     "price": 1449,
-    "rating": 5,
-    "reviewsCount": 26,
-    "badge": "new",
-    "badgeText": "New Arrival",
-    "image": "assets/images/prod_rose_quartz.jpg",
-    "gallery": [
-      "assets/images/prod_rose_quartz.jpg",
-      "assets/images/hero_nails_hd.png",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "Inspired by healing rose quartz crystals with delicate marble veins and fine iridescent golden glitter.",
+    "image": "assets/images/studio/tortoiseshell-blossom.webp",
     "shapes": [
-      "Almond",
-      "Coffin",
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "peach-tide",
+    "name": "Peach Tide",
+    "category": "trendy-designs",
+    "categoryLabel": "Trendy Designs",
+    "description": "Peach pink fades into ocean blue with tiny pearls and golden seaside charms.",
+    "price": 1399,
+    "image": "assets/images/studio/peach-tide.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "golden-meadow",
+    "name": "Golden Meadow",
+    "category": "foil-marble",
+    "categoryLabel": "Foil & Marble Art",
+    "description": "Delicate gold leaf sprigs and tiny white blossoms on soft blush pink shimmer.",
+    "price": 1399,
+    "image": "assets/images/studio/golden-meadow.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Shimmer"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Shimmer",
+    "tags": []
+  },
+  {
+    "id": "coral-confetti",
+    "name": "Coral Confetti",
+    "category": "chrome-3d",
+    "categoryLabel": "Chrome & 3D Art",
+    "description": "Coral pink birthday nails with sparkling tips and raised white floral details.",
+    "price": 1399,
+    "image": "assets/images/studio/coral-confetti.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Glitter"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Glitter",
+    "tags": []
+  },
+  {
+    "id": "midnight-lace",
+    "name": "Midnight Lace",
+    "category": "trendy-designs",
+    "categoryLabel": "Trendy Designs",
+    "description": "Glossy black nails alternate with sheer pink panels traced with black flower silhouettes.",
+    "price": 1349,
+    "image": "assets/images/studio/midnight-lace.webp",
+    "shapes": [
       "Oval"
     ],
     "finishes": [
-      "Glossy"
+      "Gloss"
     ],
-    "defaultShape": "Almond",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "glitter-glam",
-      "new-arrivals",
-      "special-occasions"
-    ]
+    "defaultShape": "Oval",
+    "defaultFinish": "Gloss",
+    "tags": []
   },
   {
-    "id": "velvet-mocha-chrome",
-    "name": "Velvet Mocha Chrome",
-    "category": "minimal-nude",
-    "categoryLabel": "Minimal & Nude",
-    "price": 1399,
-    "rating": 4.9,
-    "reviewsCount": 37,
-    "badge": null,
-    "badgeText": null,
-    "image": "assets/images/prod_velvet_mocha.jpg",
-    "gallery": [
-      "assets/images/prod_velvet_mocha.jpg",
-      "assets/images/cat_everyday_hd.png",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "Ultra-luxurious rich espresso and warm caramel chrome with a deep magnetic optical luster.",
+    "id": "ruby-sakura",
+    "name": "Ruby Sakura",
+    "category": "bridal-occasion",
+    "categoryLabel": "Bridal",
+    "description": "Red bridal nails with pink three-dimensional flowers and crystal bands over gold accents.",
+    "price": 1499,
+    "image": "assets/images/studio/ruby-sakura.webp",
     "shapes": [
-      "Almond",
-      "Square",
-      "Coffin"
+      "Square"
     ],
     "finishes": [
-      "Glossy"
+      "Gloss"
     ],
     "defaultShape": "Square",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "minimal-nude",
-      "everyday-elegance"
-    ]
+    "defaultFinish": "Gloss",
+    "tags": []
   },
   {
-    "id": "ivory-pearl-glaze",
-    "name": "Ivory Pearl Glaze",
+    "id": "vermilion-vows",
+    "name": "Vermilion Vows",
     "category": "bridal-occasion",
-    "categoryLabel": "Bridal & Occasion",
+    "categoryLabel": "Bridal",
+    "description": "Scarlet bridal nails with gold edging and a pale jewelled accent alongside a crystal band.",
     "price": 1499,
-    "rating": 5,
-    "reviewsCount": 48,
-    "badge": "bestseller",
-    "badgeText": "Bridal Pick",
-    "image": "assets/images/prod_pearl_bridal.jpg",
-    "gallery": [
-      "assets/images/prod_pearl_bridal.jpg",
-      "assets/images/top_hands_hd.png",
-      "assets/images/packaging_box_hd.png"
-    ],
-    "description": "The pinnacle of bridal opulence: sheer glazed doughnut finish, hand-set Austrian micro-pearls, and soft aura contours.",
+    "image": "assets/images/studio/vermilion-vows.webp",
     "shapes": [
-      "Almond",
-      "Oval",
-      "Coffin"
+      "Almond"
     ],
     "finishes": [
-      "Glossy"
+      "Gloss"
     ],
     "defaultShape": "Almond",
-    "defaultFinish": "Glossy",
-    "tags": [
-      "bridal-occasion",
-      "special-occasions",
-      "best-sellers"
-    ]
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "scarlet-petals",
+    "name": "Scarlet Petals",
+    "category": "bridal-occasion",
+    "categoryLabel": "Bridal",
+    "description": "Bright red gloss paired with translucent blush accent nails and raised red petals.",
+    "price": 1449,
+    "image": "assets/images/studio/scarlet-petals.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "blush-heirloom",
+    "name": "Blush Heirloom",
+    "category": "bridal-occasion",
+    "categoryLabel": "Bridal",
+    "description": "Soft pink and ivory wedding nails with sculpted petals and ornate gold details.",
+    "price": 1499,
+    "image": "assets/images/studio/blush-heirloom.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "royal-blue-cat-eye",
+    "name": "Royal Blue Cat Eye",
+    "category": "glitter-glam",
+    "categoryLabel": "Glitter & Cat Eyes",
+    "description": "Deep sapphire blue cat eye nails with a bright reflective streak and midnight edges.",
+    "price": 1399,
+    "image": "assets/images/studio/royal-blue-cat-eye.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Cat Eye"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Cat Eye",
+    "tags": []
+  },
+  {
+    "id": "berry-mist",
+    "name": "Berry Mist",
+    "category": "glitter-glam",
+    "categoryLabel": "Glitter & Cat Eyes",
+    "description": "A pale base melts into deep berry pink tips with a soft reflective shimmer.",
+    "price": 1349,
+    "image": "assets/images/studio/berry-mist.webp",
+    "shapes": [
+      "Square"
+    ],
+    "finishes": [
+      "Shimmer"
+    ],
+    "defaultShape": "Square",
+    "defaultFinish": "Shimmer",
+    "tags": []
+  },
+  {
+    "id": "ruby-crystal-french",
+    "name": "Ruby Crystal French",
+    "category": "french-tips",
+    "categoryLabel": "French tips",
+    "description": "Pearl white cat eye nails with rich red French tips and a sweeping crystal accent.",
+    "price": 1449,
+    "image": "assets/images/studio/ruby-crystal-french.webp",
+    "shapes": [
+      "Square"
+    ],
+    "finishes": [
+      "Shimmer"
+    ],
+    "defaultShape": "Square",
+    "defaultFinish": "Shimmer",
+    "tags": []
+  },
+  {
+    "id": "merlot-spark",
+    "name": "Merlot Spark",
+    "category": "minimal-nude",
+    "categoryLabel": "Everyday neutrals",
+    "description": "Deep maroon gloss with a single champagne glitter accent on each hand.",
+    "price": 1299,
+    "image": "assets/images/studio/merlot-spark.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "peach-veil-french",
+    "name": "Peach Veil French",
+    "category": "minimal-nude",
+    "categoryLabel": "Everyday neutrals",
+    "description": "Everyday peach nude nails with fine white French edges and small gold details.",
+    "price": 1299,
+    "image": "assets/images/studio/peach-veil-french.webp",
+    "shapes": [
+      "Square"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Square",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "cherry-lacquer",
+    "name": "Cherry Lacquer",
+    "category": "minimal-nude",
+    "categoryLabel": "Everyday neutrals",
+    "description": "A clean high gloss red manicure with a tapered silhouette for everyday wear.",
+    "price": 1299,
+    "image": "assets/images/studio/cherry-lacquer.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "crimson-garland",
+    "name": "Crimson Garland",
+    "category": "bridal-occasion",
+    "categoryLabel": "Bridal",
+    "description": "Red glitter engagement nails with ivory accents and delicate red and gold vines.",
+    "price": 1449,
+    "image": "assets/images/studio/crimson-garland.webp",
+    "shapes": [
+      "Oval"
+    ],
+    "finishes": [
+      "Glitter"
+    ],
+    "defaultShape": "Oval",
+    "defaultFinish": "Glitter",
+    "tags": []
+  },
+  {
+    "id": "lavender-opal",
+    "name": "Lavender Opal",
+    "category": "foil-marble",
+    "categoryLabel": "Foil & Marble Art",
+    "description": "Lilac and nude engagement nails with iridescent shimmer and curved metallic details.",
+    "price": 1449,
+    "image": "assets/images/studio/lavender-opal.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Shimmer"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Shimmer",
+    "tags": []
+  },
+  {
+    "id": "pink-ribbon-french",
+    "name": "Pink Ribbon French",
+    "category": "trendy-designs",
+    "categoryLabel": "Trendy Designs",
+    "description": "Bright bubblegum pink with fine white French lines and a pale accent nail.",
+    "price": 1299,
+    "image": "assets/images/studio/pink-ribbon-french.webp",
+    "shapes": [
+      "Square"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Square",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "pink-glitter-splash",
+    "name": "Pink Glitter Splash",
+    "category": "glitter-glam",
+    "categoryLabel": "Glitter & Cat Eyes",
+    "description": "Pink and silver glitter fades into colourful confetti at the tips.",
+    "price": 1399,
+    "image": "assets/images/studio/pink-glitter-splash.webp",
+    "shapes": [
+      "Square"
+    ],
+    "finishes": [
+      "Glitter"
+    ],
+    "defaultShape": "Square",
+    "defaultFinish": "Glitter",
+    "tags": []
+  },
+  {
+    "id": "scarlet-starlight",
+    "name": "Scarlet Starlight",
+    "category": "trendy-designs",
+    "categoryLabel": "Trendy Designs",
+    "description": "Glossy red nails with dark sparkling tips and slim silver ribbon lines.",
+    "price": 1399,
+    "image": "assets/images/studio/scarlet-starlight.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Glitter"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Glitter",
+    "tags": []
+  },
+  {
+    "id": "gothic-rose",
+    "name": "Gothic Rose",
+    "category": "chrome-3d",
+    "categoryLabel": "Chrome & 3D Art",
+    "description": "Long pointed red and ivory nails with black panels and a framed rose surrounded by gold and pearls.",
+    "price": 1499,
+    "image": "assets/images/studio/gothic-rose.webp",
+    "shapes": [
+      "Stiletto"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Stiletto",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "holographic-orchid",
+    "name": "Holographic Orchid",
+    "category": "glitter-glam",
+    "categoryLabel": "Glitter & Cat Eyes",
+    "description": "Lavender silver holographic glitter flows into vibrant orchid pink tips.",
+    "price": 1399,
+    "image": "assets/images/studio/holographic-orchid.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Holographic"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Holographic",
+    "tags": []
+  },
+  {
+    "id": "lotus-jewels",
+    "name": "Lotus Jewels",
+    "category": "chrome-3d",
+    "categoryLabel": "Chrome & 3D Art",
+    "description": "Pearly nude nails with red lotus flowers and gold bands set with colourful jewels.",
+    "price": 1499,
+    "image": "assets/images/studio/lotus-jewels.webp",
+    "shapes": [
+      "Oval"
+    ],
+    "finishes": [
+      "Shimmer"
+    ],
+    "defaultShape": "Oval",
+    "defaultFinish": "Shimmer",
+    "tags": []
+  },
+  {
+    "id": "burgundy-regalia",
+    "name": "Burgundy Regalia",
+    "category": "bridal-occasion",
+    "categoryLabel": "Bridal",
+    "description": "Burgundy and ivory nails with statement silver charms and intricate gold flourishes.",
+    "price": 1499,
+    "image": "assets/images/studio/burgundy-regalia.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "azure-outline",
+    "name": "Azure Outline",
+    "category": "french-tips",
+    "categoryLabel": "French tips",
+    "description": "Peach nude nails with sweeping turquoise blue French tips traced in fine gold.",
+    "price": 1349,
+    "image": "assets/images/studio/azure-outline.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "wine-red-french",
+    "name": "Wine Red French",
+    "category": "french-tips",
+    "categoryLabel": "French tips",
+    "description": "Soft nude nails with deep wine red French edges and matching solid red accents.",
+    "price": 1299,
+    "image": "assets/images/studio/wine-red-french.webp",
+    "shapes": [
+      "Almond"
+    ],
+    "finishes": [
+      "Gloss"
+    ],
+    "defaultShape": "Almond",
+    "defaultFinish": "Gloss",
+    "tags": []
+  },
+  {
+    "id": "sunset-daisies",
+    "name": "Sunset Daisies",
+    "category": "glitter-glam",
+    "categoryLabel": "Glitter & Cat Eyes",
+    "description": "Shimmering pink and ivory nails with gold glitter tips and bright orange and pink flower petals.",
+    "price": 1399,
+    "image": "assets/images/studio/sunset-daisies.webp",
+    "shapes": [
+      "Square"
+    ],
+    "finishes": [
+      "Shimmer"
+    ],
+    "defaultShape": "Square",
+    "defaultFinish": "Shimmer",
+    "tags": []
+  },
+  {
+    "id": "lunar-french",
+    "name": "Lunar French",
+    "category": "french-tips",
+    "categoryLabel": "French tips",
+    "description": "Black French tips on pearly white and silver nails with delicate crescent moons and stars.",
+    "price": 1349,
+    "image": "assets/images/studio/lunar-french.webp",
+    "shapes": [
+      "Oval"
+    ],
+    "finishes": [
+      "Shimmer"
+    ],
+    "defaultShape": "Oval",
+    "defaultFinish": "Shimmer",
+    "tags": []
   }
 ]

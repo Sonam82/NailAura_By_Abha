@@ -1,0 +1,19 @@
+<?php defined('ABSPATH') || exit; $shop=nailaura_design_shop_url(); $fit=nailaura_design_page_url('size-guide'); ?>
+<section class="hero wrap"><div class="hero-copy"><p class="eyebrow"><span class="tiny-star">✦</span> HANDCRAFTED PRESS-ON NAILS</p><h1>A little art.<br>A little luxury.<br><em>Entirely you.</em></h1><p>For the everyday moments and the unforgettable ones. Discover nails that feel as special as you are.</p><div class="hero-actions"><a class="button" href="<?php echo esc_url($shop); ?>">Find your aura ↗</a><?php if($fit): ?><a class="text-link" href="<?php echo esc_url($fit); ?>">New to press-ons? →</a><?php endif; ?></div><div class="hero-note"><span class="small-star">✧</span><span>Made by hand. Worn your way.<br><small>A personal touch in every little detail.</small></span></div></div><div class="hero-image"><img src="<?php echo esc_url(nailaura_design_asset('images/brand-hero.webp')); ?>" alt="Blush French manicure with pearl details on ivory silk" width="1122" height="1402" fetchpriority="high"><span class="hero-image-label">THE ART OF A LITTLE EVERYDAY LUXURY</span><div class="hero-seal">made with<br><em>a little love</em><span>✦</span></div></div></section>
+<div class="values-strip"><span>✦ Individually handcrafted</span><span>✦ Designed to wear again</span><span>✦ A fit that feels like you</span><span>✦ Made with love by Abha</span></div>
+<section class="section wrap"><div class="section-top"><div><p class="eyebrow">THE NAILAURA EDIT</p><h2>Meet your next <em>obsession.</em></h2></div><a class="text-link" href="<?php echo esc_url($shop); ?>">Explore the collection ↗</a></div>
+<?php if(class_exists('WooCommerce')) echo do_shortcode('[products limit="4" columns="4" orderby="date" order="DESC" visibility="visible"]'); ?>
+</section>
+<section class="mood-section section"><div class="wrap"><div class="section-top"><div><p class="eyebrow">A SET FOR EVERY SIDE OF YOU</p><h2>What’s your <em>mood?</em></h2></div><p>Quiet elegance or a little extra.<br>There’s an aura for that.</p></div><div class="mood-grid">
+<?php if(class_exists('WooCommerce')) foreach(array('minimal-nude'=>'The everyday muse','glitter-glam'=>'A little golden hour','bridal-occasion'=>'Your forever moment') as $slug=>$label) {
+    $term=get_term_by('slug',$slug,'product_cat');
+    if(!$term)continue;
+    $category_link=get_term_link($term);
+    if(is_wp_error($category_link))continue;
+    $products=wc_get_products(array('status'=>'publish','limit'=>1,'category'=>array($slug),'visibility'=>'visible'));
+    if(!$products)continue;
+    echo '<a class="mood-card" href="'.esc_url($category_link).'">'.$products[0]->get_image('woocommerce_thumbnail').'<div><h3>'.esc_html($label).'</h3><span>↗</span></div></a>';
+} ?>
+</div></div></section>
+<section class="story-section section wrap"><div class="story-image"><img src="<?php echo esc_url(nailaura_design_asset('images/brand-hero.webp')); ?>" alt="Delicate pearl accents and soft blush nails" width="1122" height="1402" loading="lazy"><span class="photo-caption">Beauty is in the little things.</span></div><div class="story-copy"><p class="eyebrow">FROM ABHA, WITH LOVE</p><h2>Small canvases.<br><em>Endless expression.</em></h2><p>NailAura began with a simple belief: your nails can be a little piece of who you are. A quiet confidence. A playful mood. A moment worth celebrating.</p><p>Each design brings together thoughtful details and a personal touch — so you can carry a little art into your everyday.</p><?php $about=nailaura_design_page_url('about'); if($about): ?><a class="text-link" href="<?php echo esc_url($about); ?>">Step inside our story ↗</a><?php endif; ?><span class="signature">With love, Abha</span></div></section>
+<section class="closing wrap"><span>✦</span><p class="eyebrow">YOUR NEXT LITTLE JOY</p><h2>Good days start<br>with <em>beautiful details.</em></h2><a class="button" href="<?php echo esc_url($shop); ?>">Find your perfect set ↗</a></section>
